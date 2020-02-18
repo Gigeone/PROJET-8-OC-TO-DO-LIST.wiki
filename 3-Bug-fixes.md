@@ -10,10 +10,10 @@ This was caused due to type issue in addToDo function.
 
 The initial mechanism of generating a new id can lead to creating duplicate ids.
 
-`var newId = "";`
-`var charset = "0123456789";`
-`for (var i = 0; i < 6; i++) {`
-  `newId += charset.charAt(Math.floor(Math.random() * charset.length));`
-`}`
+    var newId = "";
+    var charset = "0123456789";
+    for (var i = 0; i < 6; i++) {
+    newId += charset.charAt(Math.floor(Math.random() * charset.length));
+    }
 
 above id generation mechanism changed as below. `var newId = new Date().getTime();`
