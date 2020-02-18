@@ -7,8 +7,8 @@ All tests are contained in the file located at test/ControllerSpec.js. New tests
 # Running the tests
 The tests are easily run by opening the file test/SpecRunner.html in a browser.
 
-Screenshot showing the tests completed
-tests
+# Screenshot showing the tests completed
+# tests
 
 # Test 1: Should show entries on startup
 
