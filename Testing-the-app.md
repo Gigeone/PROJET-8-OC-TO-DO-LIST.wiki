@@ -1,22 +1,22 @@
-Testing framework
+# Testing framework
 The testing framework used is the Open Source Jasmine JavaScript Testing Framework. Jasmine allows for writing test in a behavior-driven development style and includes an assertion (expections) library and a test double (spy) library.
 
-Test location
+# Test location
 All tests are contained in the file located at test/ControllerSpec.js. New tests can be added (and existing edited) in this file.
 
-Running the tests
+# Running the tests
 The tests are easily run by opening the file test/SpecRunner.html in a browser.
 
 Screenshot showing the tests completed
 tests
 
-Test 1: Should show entries on startup
-it('should show entries on start-up', function () {
-		var todo = {title: 'my todo'};
-		setUpModel([todo]);
-		subject.setView('');
-		expect(view.render).toHaveBeenCalledWith('showEntries', [todo]);
-});
+# Test 1: Should show entries on startup
+`it('should show entries on start-up', function () {`
+	`var todo = {title: 'my todo'};`
+	`setUpModel([todo]);`
+	`subject.setView('');`
+	`expect(view.render).toHaveBeenCalledWith('showEntries', [todo]);`
+`});`
 Test 2: Should show active entries
 it('should show active entries', function () {
 		var todo = {title: 'my todo'};
