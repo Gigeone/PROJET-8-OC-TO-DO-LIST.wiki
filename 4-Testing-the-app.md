@@ -12,7 +12,6 @@ The tests are easily run by opening the file test/SpecRunner.html in a browser.
 # Test 1: Should show entries on startup
 
 `it('should show entries on start-up', function () {
-			// TODO: write test
 			var todo = {title: 'my todo'};
 			setUpModel([todo]);
 			subject.setView('');
