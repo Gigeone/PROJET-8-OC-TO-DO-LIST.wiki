@@ -20,6 +20,49 @@ C'est ici que l'application s'initialisera, avec sa base de données, son contro
 * `Todo` : met en place la todo-list "todos-vaillajs" qui sera stockée dans le LocalStorage du navigateur. Elle crée une instance du model qui permettra d'intéragir avec les données (créer, lire, mettre à jour, efface). Le template html de base d'un todo est définit ici, et la view par défaut est attachée à ce template. (dans ce projet, la viewne contient pas de HTML, tout est dans le template.js) Le controller fait alors le lien entre le model et la view.
 * `setView `: gère le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
 
+## controller.js
+
+The Controller handles the communication between the model and the view. Initially, the controller binds the following functions into the view.
+
+* newTodo - trigger when adding a new todo
+* itemEdit - trigger when todo double-clicked to edit
+* itemEditDone - trigger when todo edit is completed
+* itemEditCancel - trigger when todo edit is cancelled
+* itemRemove - trigger when a todo is removed
+* itemToggle - trigger when todo state is toggled
+* removeCompleted - trigger when clear completed todos
+* toggleAll - trigger when changing the state of all todos
+
+In addition to that, the controller is capable of handling routing of the application. The controller identifies the router changes and trigger filter function with relevant state params in setView function.
+C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
+
+Controller : Crée le lien entre le model et la view.
+Controller.prototype.setView : Initialise la vue.
+Controller.prototype.showAll : Affiche tous les todos.
+Controller.prototype.showActive : Affiche les todos actifs.
+Controller.prototype.showCompleted : Affiche les todos complétés.
+Controller.prototype.addItem : Ajoute un todo.
+Controller.prototype.editItem : Modifie le titre d'un todo.
+Controller.prototype.editItemSave : Enregistrer un todo dont le titre a été modifié.
+Controller.prototype.editItemCancel : Annule la modification du titre d'un todo.
+Controller.prototype.removeItem : Supprime un todo.
+Controller.prototype.removeCompletedItems : Supprime tous les todos complétés.
+Controller.prototype.toggleComplete : Coche ou décoche un todo.
+Controller.prototype.toggleAll : Coche ou décoche tous les todos.
+Controller.prototype._updateCount : Met à jour le nombre de todos.
+Controller.prototype._filter : Filtre les todos selon leur statut.
+Controller.prototype._updateFilterState : Mets à jour le statut coché selon l'url.
+
+## helpers.js
+
+Le fichier `helpers.js` rassemble des fonctions permettant de sélectionner des éléments dans le DOM, d'ajouter ou supprimer des eventListeners à des éléments donnés, et de trouver le parent d'un élément html.
+
+* `qs` : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre * élement (scope).
+* `qsa` : Nommé ainsi pour query SelectorAll, récupère tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
+* `$on` : Attache un addEventListener à un élément existant.
+* `$delegate` : Attache un gestionnaire d’événements à un élément existant ou qui sera créé par la suite.
+* `$parent` : Permet de récupérer le parent d'un élément html.
+
 ## model.js
 
 Le `model.js` permet les actions suivantes:
@@ -32,6 +75,27 @@ Le `model.js` permet les actions suivantes:
 * `Model.prototype.getCount` : Compte le nombre de todos.
 
 Ce fichier est responsable de récupérer et de gérer les informations dans la base.
+
+## store.js
+
+Ce fichier va créer un nouvel objet qui sera la base de données et qui sera stocké dans le LocalStorage du navigateur.
+Plusieurs fonctions permettent d'effectuer diverses actions: 
+
+* `store` - Créé une nouvelle base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
+* `save` - enregistre un nouvel item, ou met à jour un item déjà existant. 
+* `find` - permet de trouver un item en fonction d'un Id donné.
+* `findAll` - retourne tous les items de la base.
+* `remove` - supprime un item de la base.
+* `drop` - efface toute la base.
+
+## template.js
+
+Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes appelées seulement dans les fichiers template.js et view.js.
+
+* `Template` : Fourni un template par défaut.
+* `Template.prototype.show` : Récupère le template par défaut et y injecte les informations du todo.
+* `Template.prototype.itemCounter` : Gère l'affichage du nombre de todos.
+* `Template.prototype.clearCompletedButton` : Gère l'affichage du bouton "Clear completed".
 
 ## View
 
@@ -67,67 +131,8 @@ View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus d
 View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
 View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
 
-## Controller
-
-The Controller handles the communication between the model and the view. Initially, the controller binds the following functions into the view.
-
-* newTodo - trigger when adding a new todo
-* itemEdit - trigger when todo double-clicked to edit
-* itemEditDone - trigger when todo edit is completed
-* itemEditCancel - trigger when todo edit is cancelled
-* itemRemove - trigger when a todo is removed
-* itemToggle - trigger when todo state is toggled
-* removeCompleted - trigger when clear completed todos
-* toggleAll - trigger when changing the state of all todos
-
-In addition to that, the controller is capable of handling routing of the application. The controller identifies the router changes and trigger filter function with relevant state params in setView function.
-C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
-
-Controller : Crée le lien entre le model et la view.
-Controller.prototype.setView : Initialise la vue.
-Controller.prototype.showAll : Affiche tous les todos.
-Controller.prototype.showActive : Affiche les todos actifs.
-Controller.prototype.showCompleted : Affiche les todos complétés.
-Controller.prototype.addItem : Ajoute un todo.
-Controller.prototype.editItem : Modifie le titre d'un todo.
-Controller.prototype.editItemSave : Enregistrer un todo dont le titre a été modifié.
-Controller.prototype.editItemCancel : Annule la modification du titre d'un todo.
-Controller.prototype.removeItem : Supprime un todo.
-Controller.prototype.removeCompletedItems : Supprime tous les todos complétés.
-Controller.prototype.toggleComplete : Coche ou décoche un todo.
-Controller.prototype.toggleAll : Coche ou décoche tous les todos.
-Controller.prototype._updateCount : Met à jour le nombre de todos.
-Controller.prototype._filter : Filtre les todos selon leur statut.
-Controller.prototype._updateFilterState : Mets à jour le statut coché selon l'url.
-
-## store.js
-
-Ce fichier va créer un nouvel objet qui sera la base de données et qui sera stocké dans le LocalStorage du navigateur.
-Plusieurs fonctions permettent d'effectuer diverses actions: 
-
-* `store` - Créé une nouvelle base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
-* `save` - enregistre un nouvel item, ou met à jour un item déjà existant. 
-* `find` - permet de trouver un item en fonction d'un Id donné.
-* `findAll` - retourne tous les items de la base.
-* `remove` - supprime un item de la base.
-* `drop` - efface toute la base.
-
-## helpers.js
-
-Le fichier `helpers.js` rassemble des fonctions permettant de sélectionner des éléments dans le DOM, d'ajouter ou supprimer des eventListeners à des éléments donnés, et de trouver le parent d'un élément html.
-
-* `qs` : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre * élement (scope).
-* `qsa` : Nommé ainsi pour query SelectorAll, récupère tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-* `$on` : Attache un addEventListener à un élément existant.
-* `$delegate` : Attache un gestionnaire d’événements à un élément existant ou qui sera créé par la suite.
-* `$parent` : Permet de récupérer le parent d'un élément html.
 
 
-## template.js
 
-Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes appelées seulement dans les fichiers template.js et view.js.
 
-* `Template` : Fourni un template par défaut.
-* `Template.prototype.show` : Récupère le template par défaut et y injecte les informations du todo.
-* `Template.prototype.itemCounter` : Gère l'affichage du nombre de todos.
-* `Template.prototype.clearCompletedButton` : Gère l'affichage du bouton "Clear completed".
+
