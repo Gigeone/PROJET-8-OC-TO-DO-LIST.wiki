@@ -39,7 +39,7 @@ Passez votre souris le todo dont vous souhaitez modifier le titre et cliquez sur
 
 Un champ de saisie vous permet alors de modifier le texte. Il vous suffira alors d'appuyer sur la touche Entrée de votre clavier pour valider la modification :
 
-
+<img width="631" alt="DescFonct16" src="https://user-images.githubusercontent.com/56991463/75482350-f2215200-59a4-11ea-969e-dff802aed47a.png">
 
 ## Supprimer un todo
 
