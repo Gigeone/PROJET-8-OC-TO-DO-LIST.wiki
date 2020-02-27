@@ -1,3 +1,5 @@
+![Diag To Do](https://user-images.githubusercontent.com/56991463/75473681-eb3f1300-5995-11ea-9c4c-2e2bf2c9b921.jpg)
+
 ### When analyzing the performance of our app in Chrome Developer Tools, we can see that the performance score is great for an app!
 
 * We can start analyzing the First meaningful paint and First interactive which are way lower than the other app and the website is loading much faster.
