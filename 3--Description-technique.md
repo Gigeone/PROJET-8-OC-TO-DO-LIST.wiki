@@ -15,32 +15,23 @@ L'application utilise une architecture MVC qui apporte de réels avantages:
 
 ## app.js
 
-C'est ici que l'application s'initialisera, avec sa base de données, son controller, etc... C'est également dans ce fichier qu'est géré la mise à jour de la view au chargement de la page ou à chaque changement d'url (grâce à la fonction $on qui a été définit dans le fichier helpers.js)
+C'est ici que l'application s'initialisera, avec sa base de données, son controller, etc... C'est également dans ce fichier qu'est géré la mise à jour de la view au chargement de la page ou à chaque changement d'url (grâce à la fonction `$on` qui a été définit dans le fichier `helpers.js`)
 
-Todo : met en place la todo-list "todos-vaillajs" qui sera stockée dans le LocalStorage du navigateur. Elle crée une instance du model qui permettra d'intéragir avec les données (créer, lire, mettre à jour, efface). Le template html de base d'un todo est définit ici, et la view par défaut est attachée à ce template. (dans ce projet, la viewne contient pas de HTML, tout est dans le template.js) Le controller fait alors le lien entre le model et la view.
-setView : gère le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
+* `Todo` : met en place la todo-list "todos-vaillajs" qui sera stockée dans le LocalStorage du navigateur. Elle crée une instance du model qui permettra d'intéragir avec les données (créer, lire, mettre à jour, efface). Le template html de base d'un todo est définit ici, et la view par défaut est attachée à ce template. (dans ce projet, la viewne contient pas de HTML, tout est dans le template.js) Le controller fait alors le lien entre le model et la view.
+* `setView `: gère le chargement de la view en fonction de l'url actuelle. Cette fonction est appelée au chargement de la page, mais également lorsque le hashtag de l'url change.
 
-## Model
+## model.js
 
-The model handles the following actions.
+Le `model.js` permet les actions suivantes:
 
-* read
-* remove
-* removeAll
-* update
-* getCount
+* `Model.prototype.create` : Créé un nouveau model de todo.
+* `Model.prototype.read` : Récupère un ou plusieurs models de stockage existant.
+* `Model.prototype.update` : Met à jour un model.
+* `Model.prototype.remove` : Supprime un model du stockage.
+* `Model.prototype.removeAll` : Supprime tous les models du stockage.
+* `Model.prototype.getCount` : Compte le nombre de todos.
 
-The model is responsible for handling the storage and expose the details from storage by triggering manipulations based on given queries or data.
-
-Ce fichier va initialiser le model et s'occupera de récupérer et de gérer les informations dans la base. Nous allons décrire la fonction Model et ses méthodes. À noter que ces méthodes ne sont appelées que dans le fichier model.js, ainsi que dans le fichier controller.js qui va se charger de faire le lien entre la gestion des données et l'affichage des données.
-
-Model : Créé une nouvelle instance de model.
-Model.prototype.create : Créé un nouveau model de todo.
-Model.prototype.read : Recupère un ou plusieurs models de stockage existant.
-Model.prototype.update : Met à jour un model.
-Model.prototype.remove : Supprime un model du stockage.
-Model.prototype.removeAll : Supprime tous les models du stockage.
-Model.prototype.getCount : Compte le nombre de todos.
+Ce fichier est responsable de récupérer et de gérer les informations dans la base.
 
 ## View
 
@@ -108,36 +99,29 @@ Controller.prototype.toggleAll : Coche ou décoche tous les todos.
 Controller.prototype._updateCount : Met à jour le nombre de todos.
 Controller.prototype._filter : Filtre les todos selon leur statut.
 Controller.prototype._updateFilterState : Mets à jour le statut coché selon l'url.
-## Storage
 
-The storage is capable of maintaining the todo data in the LocalStorage. It has the following functions to execute particular actions.
+## store.js
 
-* save - save a new todo
-* find - return todo for the given id
-* findAll - return all todo data
-* remove - remove a todo with the given id
-* drop - drop the data in the LocalStorage
+Ce fichier va créer un nouvel objet qui sera la base de données et qui sera stocké dans le LocalStorage du navigateur.
+Plusieurs fonctions permettent d'effectuer diverses actions: 
 
-Ce fichier va créer une nouvel objet qui sera la base de données et qui sera stockée dans le LocalStorage du navigateur. Nous allons décrire la fonction Store et ses méthodes. À noter que ces méthodes ne sont appelées que dans le fichier model.js.
+* `store` - Créé une nouvelle base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
+* `save` - enregistre un nouvel item, ou met à jour un item déjà existant. 
+* `find` - permet de trouver un item en fonction d'un Id donné.
+* `findAll` - retourne tous les items de la base.
+* `remove` - supprime un item de la base.
+* `drop` - efface toute la base.
 
-Store : Créé une nouvelle base de données dans le LocalStorage du navigateur, si elle n'existe pas déjà.
-Store.prototype.find : Permet de trouver un item dans la base à partir d'une requête.
-Store.prototype.findAll : Récupère tous les items de la base.
-Store.prototype.save : Enregistre un nouvel item, ou met à jour un item déjà existant.
-Store.prototype.remove : Retirer un item de la base.
-Store.prototype.drop : Efface toute la base.
+## helpers.js
 
-## Helper
+Le fichier `helpers.js` rassemble des fonctions permettant de sélectionner des éléments dans le DOM, d'ajouter ou supprimer des eventListeners à des éléments donnés, et de trouver le parent d'un élément html.
 
-The helper function provides support functions for selecting elements in the DOM, adding and removing event listeners for the given elements, find parent node when the child is given.
-Ce n'est pas le fichier le plus important, mais il est primordiale d'aller le lire avant les autres si on souhaite comprendre pleinement certains bouts de code dans les autres fichiers. Au lieu de charger une dépendance très lourde comme jQuery afin d'effectuer quelques opérations très légères, nous avons créé des helpers.
+* `qs` : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre * élement (scope).
+* `qsa` : Nommé ainsi pour query SelectorAll, récupère tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
+* `$on` : Attache un addEventListener à un élément existant.
+* `$delegate` : Attache un gestionnaire d’événements à un élément existant ou qui sera créé par la suite.
+* `$parent` : Permet de récupérer le parent d'un élément html.
 
-qs : Nommé ainsi pour querySelector, récupère le premier élément html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-qsa : Nommé ainsi pour query SelectorAll, récupères tous les éléments html d'après un sélecteur à l'intérieur d'un autre élement (scope).
-$on : Attache un addEventListener à un élément existant.
-$delegate : Attache un gestionnaire d'évènements à un élément existant ou qui sera créé par la suite.
-$parent : Permet de récupérer le parent d'un élément html.
-forEach : Simplifie la gestion d'un forEach sur des éléments HTML.
 
 ## template.js
 
