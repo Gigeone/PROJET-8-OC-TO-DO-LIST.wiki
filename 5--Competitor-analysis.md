@@ -1,4 +1,4 @@
-![Diag To Do](https://user-images.githubusercontent.com/56991463/75473266-1ffe9a80-5995-11ea-8c4f-ff93008012e0.jpg)
+<img width="738" alt="Diagnostic concurrent TODOLISTME" src="https://user-images.githubusercontent.com/56991463/75473573-b5019380-5995-11ea-86de-4c04b3e01d89.png">
 
 ### We gonna analyze the performance of the website todolistme.net with Chrome Developer Tools and find issues in performance and a way how to fix them:
 
