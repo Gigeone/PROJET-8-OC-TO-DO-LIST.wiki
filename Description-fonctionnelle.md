@@ -41,7 +41,7 @@ Un champ de saisie vous permet alors de modifier le texte. Il vous suffira alors
 
 
 
-## ## Supprimer un todo
+## Supprimer un todo
 
 Passez votre souris sur le todo que vous souhaitez supprimer puis cliquez sur la croix de suppression située à droite :
 
@@ -65,7 +65,8 @@ Le todo passe alors du statut "Active" au statut "Completed":
 
 Cliquez sur le bouton "Active" pour afficher les todos à terminer :
 
-<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75479458-de272180-599f-11ea-9c10-f36df4c1192d.png">
+<img width="500" alt="DescFonct11" src="https://user-images.githubusercontent.com/56991463/75482034-4d067980-59a4-11ea-8ba8-f8a8561a1c05.png">
+
 
 
 Cliquez sur le bouton "Completed" pour afficher les todos terminés :
