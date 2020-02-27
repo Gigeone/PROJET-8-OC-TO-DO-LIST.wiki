@@ -1,14 +1,19 @@
-## Installation
+# Installation
 
 Téléchargez la dernière version du projet ou clonez le sur votre machine avec la commande git clone https://github.com/Gigeone/PROJET-8-OC-TO-DO-LIST.git.  
 Une fois les fichiers installés dans un repertoire, allez dans ce repertoire et lancer la commande `npm install` pour y installer les dépendances.  
 Lancez le fichier `index.html` qui se trouve à la racine du projet.
 
-## Introduction
+# Vue d'ensemble
 
-The application is implemented based on MVC architecture. In this way adding new features, decoupling existing features has become easier. The MVC architecture ensures that actions triggered in view invoke methods from the controller. The controller methods do particular changes to the model and change the state of the model. The model is also controlling the storage itself. When this process ends, the controller returns the response back with the changes reflected in the storage captured through the model.
+L'application utilise une architecture MVC qui apporte de réels avantages: 
+* Une conception claire et efficace grâce à la séparation des données de la vue et du contrôleur
+* Un gain de temps de maintenance et d’évolution du site
+* Une plus grande souplesse pour organiser le développement du site entre différents développeurs (indépendance des données, de l’affichage (webdesign) et des actions)
 
-## App
+# Fonctionnement technique de l'application
+
+## app.js
 
 C'est ici que l'application s'initialisera, avec sa base de données, son controller, etc... C'est également dans ce fichier qu'est géré la mise à jour de la view au chargement de la page ou à chaque changement d'url (grâce à la fonction $on qui a été définit dans le fichier helpers.js)
 
@@ -134,11 +139,11 @@ $delegate : Attache un gestionnaire d'évènements à un élément existant ou q
 $parent : Permet de récupérer le parent d'un élément html.
 forEach : Simplifie la gestion d'un forEach sur des éléments HTML.
 
-## template
+## template.js
 
-Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes. À noter que ces méthodes ne sont appelées que dans les fichiers template.js et view.js.
+Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes appelées seulement dans les fichiers template.js et view.js.
 
-Template : Fourni un template par défaut.
-Template.prototype.show : Récupère le template par défaut et y injecte les informations du todo.
-Template.prototype.itemCounter : Gère l'affichage du nombre de todos.
-Template.prototype.clearCompletedButton : Gère l'affichage du bouton "Clear completed".
+* `Template` : Fourni un template par défaut.
+* `Template.prototype.show` : Récupère le template par défaut et y injecte les informations du todo.
+* `Template.prototype.itemCounter` : Gère l'affichage du nombre de todos.
+* `Template.prototype.clearCompletedButton` : Gère l'affichage du bouton "Clear completed".
