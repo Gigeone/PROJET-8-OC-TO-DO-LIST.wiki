@@ -9,6 +9,8 @@ The tests are easily run by opening the file test/SpecRunner.html in a browser.
 
 # Screenshot showing the tests completed
 
+<img width="947" alt="Tests Results" src="https://user-images.githubusercontent.com/56991463/75473830-29d4cd80-5996-11ea-85d5-8162f65cb6a0.png">
+
 # Test 1: Should show entries on startup
 
     it('should show entries on start-up', function () {
