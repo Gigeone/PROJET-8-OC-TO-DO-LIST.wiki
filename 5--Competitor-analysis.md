@@ -1,3 +1,5 @@
+![Diag To Do](https://user-images.githubusercontent.com/56991463/75473266-1ffe9a80-5995-11ea-8c4f-ff93008012e0.jpg)
+
 ### We gonna analyze the performance of the website todolistme.net with Chrome Developer Tools and find issues in performance and a way how to fix them:
 
 * The big issue for this app is the loading time: it has a First meaningful paint and First interactive time too high and there are different opportunities shown by Google to fix it:
