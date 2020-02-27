@@ -39,26 +39,27 @@ Passez votre souris le todo dont vous souhaitez modifier le titre et cliquez sur
 
 Un champ de saisie vous permet alors de modifier le texte. Il vous suffira alors d'appuyer sur la touche Entrée de votre clavier pour valider la modification :
 
-<img width="705" alt="DescFonct07" src="https://user-images.githubusercontent.com/56991463/75479443-d6677d00-599f-11ea-99dd-47dd8c5d59e2.png">
+
 
 ## ## Supprimer un todo
 
 Passez votre souris sur le todo que vous souhaitez supprimer puis cliquez sur la croix de suppression située à droite :
 
-<img width="652" alt="DescFonct08" src="https://user-images.githubusercontent.com/56991463/75479447-d8c9d700-599f-11ea-834c-135abf2f1348.png">
+<img width="705" alt="DescFonct07" src="https://user-images.githubusercontent.com/56991463/75479443-d6677d00-599f-11ea-99dd-47dd8c5d59e2.png">
 
 Le todo disparaît immédiatement :
-<img width="500" alt="DescFonct09" src="https://user-images.githubusercontent.com/56991463/75479454-dc5d5e00-599f-11ea-85cb-2fddba8ce8c3.png">
+
+<img width="652" alt="DescFonct08" src="https://user-images.githubusercontent.com/56991463/75479447-d8c9d700-599f-11ea-834c-135abf2f1348.png">
 
 ## Terminer un todo
 
 Quand vous avez fini une tâche, cliquez sur la checkbox située à gauche du todo :
 
-<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75479458-de272180-599f-11ea-9c10-f36df4c1192d.png">
+<img width="500" alt="DescFonct09" src="https://user-images.githubusercontent.com/56991463/75479454-dc5d5e00-599f-11ea-85cb-2fddba8ce8c3.png">
 
 Le todo passe alors du statut "Active" au statut "Completed":
 
-<img width="500" alt="DescFonct11" src="https://user-images.githubusercontent.com/56991463/75479462-dff0e500-599f-11ea-8db0-e1edc2cc5701.png">
+<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75479458-de272180-599f-11ea-9c10-f36df4c1192d.png">
 
 ## Filtrer les todos selon leur statut
 
