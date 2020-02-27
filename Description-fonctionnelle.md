@@ -59,20 +59,22 @@ Quand vous avez fini une tâche, cliquez sur la checkbox située à gauche du to
 
 Le todo passe alors du statut "Active" au statut "Completed":
 
-<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75479458-de272180-599f-11ea-9c10-f36df4c1192d.png">
+
 
 ## Filtrer les todos selon leur statut
 
 Cliquez sur le bouton "Active" pour afficher les todos à terminer :
 
-<img width="500" alt="DescFonct12" src="https://user-images.githubusercontent.com/56991463/75479477-e4b59900-599f-11ea-82cb-8e9a5f208cae.png">
+<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75479458-de272180-599f-11ea-9c10-f36df4c1192d.png">
 
 
 Cliquez sur le bouton "Completed" pour afficher les todos terminés :
-<img width="500" alt="DescFonct13" src="https://user-images.githubusercontent.com/56991463/75479480-e717f300-599f-11ea-8e46-a72b0fcd14e3.png">
+
+<img width="500" alt="DescFonct12" src="https://user-images.githubusercontent.com/56991463/75479477-e4b59900-599f-11ea-82cb-8e9a5f208cae.png">
 
 
 Cliquez sur le bouton "All" pour afficher de nouveau tous les todos :
 
+<img width="500" alt="DescFonct13" src="https://user-images.githubusercontent.com/56991463/75479480-e717f300-599f-11ea-8e46-a72b0fcd14e3.png">
 <img width="613" alt="DescFonct14" src="https://user-images.githubusercontent.com/56991463/75479485-e97a4d00-599f-11ea-87d5-7a8ce27bd43d.png">
 
