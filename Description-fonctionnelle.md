@@ -78,4 +78,12 @@ Cliquez sur le bouton "All" pour afficher de nouveau tous les todos :
 
 <img width="500" alt="DescFonct13" src="https://user-images.githubusercontent.com/56991463/75479480-e717f300-599f-11ea-8e46-a72b0fcd14e3.png">
 
+## Effacer tous les todos terminés
 
+Cliquez sur le bouton "Clear completed" pour effacer tous les todos terminés :
+
+<img width="613" alt="DescFonct14" src="https://user-images.githubusercontent.com/56991463/75482457-2eed4900-59a5-11ea-9f40-da63f5cf440d.png">
+
+Ils disparaissent immédiatement :
+
+<img width="586" alt="DescFonct15" src="https://user-images.githubusercontent.com/56991463/75482531-4af0ea80-59a5-11ea-87e4-f5e227ff1903.png">
