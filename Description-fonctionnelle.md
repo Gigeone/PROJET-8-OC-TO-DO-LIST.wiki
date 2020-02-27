@@ -59,7 +59,7 @@ Quand vous avez fini une tâche, cliquez sur la checkbox située à gauche du to
 
 Le todo passe alors du statut "Active" au statut "Completed":
 
-
+<img width="500" alt="DescFonct10" src="https://user-images.githubusercontent.com/56991463/75482173-8c34ca80-59a4-11ea-885c-1e5518e56798.png">
 
 ## Filtrer les todos selon leur statut
 
@@ -77,5 +77,5 @@ Cliquez sur le bouton "Completed" pour afficher les todos terminés :
 Cliquez sur le bouton "All" pour afficher de nouveau tous les todos :
 
 <img width="500" alt="DescFonct13" src="https://user-images.githubusercontent.com/56991463/75479480-e717f300-599f-11ea-8e46-a72b0fcd14e3.png">
-<img width="613" alt="DescFonct14" src="https://user-images.githubusercontent.com/56991463/75479485-e97a4d00-599f-11ea-87d5-7a8ce27bd43d.png">
+
 
