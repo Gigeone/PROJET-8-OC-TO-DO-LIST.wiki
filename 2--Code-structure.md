@@ -1,3 +1,9 @@
+## Installation
+
+Téléchargez la dernière version du projet ou clonez le sur votre machine avec la commande git clone  .
+Une fois les fichiers installés dans un repertoire, allez dans ce repertoire et lancer la commande npm install pour y installer les dépendances.
+Lancez le fichier index.html qui se trouve à la racine du projet.
+
 ## Introduction
 
 The application is implemented based on MVC architecture. In this way adding new features, decoupling existing features has become easier. The MVC architecture ensures that actions triggered in view invoke methods from the controller. The controller methods do particular changes to the model and change the state of the model. The model is also controlling the storage itself. When this process ends, the controller returns the response back with the changes reflected in the storage captured through the model.
