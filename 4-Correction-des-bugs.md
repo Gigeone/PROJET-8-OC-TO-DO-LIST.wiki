@@ -22,4 +22,5 @@ devient `var newId = new Date().getTime();`
 
 Le Toggle All ne fonctionnait pas au clic sur la flèche. Il manquait un id à la checkbox située à gauche du champ de saisie principal, ce qui empêchait au bouton de fonctionner correctement. Le problème était situé dans le fichier html.
 
-`<input class="toggle-all" type="checkbox">`  devient  `<input class="toggle-all" id="toggle-all" type="checkbox">`
+`<input class="toggle-all" type="checkbox">`  devient  
+`<input class="toggle-all" id="toggle-all" type="checkbox">`
