@@ -1,13 +1,13 @@
-# Testing framework
-The testing framework used is the Open Source Jasmine JavaScript Testing Framework. Jasmine allows for writing test in a behavior-driven development style and includes an assertion (expections) library and a test double (spy) library.
+# Framework de tests
+Le framework de test utilisé est Jasmine. C'est est un framework de tests open source pour JavaScript. Il possède une syntaxe assez facile à prendre en main. Les tests unitaires sont des méthodes permettant de tester de façon unitaire des éléments d’un code source. Leur principal objectif est de vérifier le bon fonctionnement de sous-ensembles de code tels que les fonctions, les procédures, les classes, etc. Les tests unitaires garantissent que ces éléments de base fonctionnent comme souhaité et préviennent des potentiels bugs.
 
-# Test location
-All tests are contained in the file located at test/ControllerSpec.js. New tests can be added (and existing edited) in this file.
+# Localisation des tests
+Tous les tests sont situés dans le fichier test/ControllerSpec.js. De nouveaux tests peuvent être ajoutés dans ce fichier.
 
-# Running the tests
-The tests are easily run by opening the file test/SpecRunner.html in a browser.
+# Fonctionnement des tests
+Les tests sont facilement lancés par l'ouverture du fichier test/SpecRunner.html dans un navigateur.
 
-# Screenshot showing the tests completed
+# Screenshot montrant les tests complétés.
 
 <img width="947" alt="Tests Results" src="https://user-images.githubusercontent.com/56991463/75473830-29d4cd80-5996-11ea-85d5-8162f65cb6a0.png">
 
