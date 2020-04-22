@@ -22,18 +22,19 @@ C'est ici que l'application s'initialisera, avec sa base de données, son contro
 
 ## controller.js
 
-The Controller handles the communication between the model and the view. Initially, the controller binds the following functions into the view.
 
-* `newTodo` - trigger when adding a new todo
-* `itemEdit` - trigger when todo double-clicked to edit
-* `itemEditDone` - trigger when todo edit is completed
-* `itemEditCancel` - trigger when todo edit is cancelled
-* `itemRemove` - trigger when a todo is removed
-* `itemToggle` - trigger when todo state is toggled
-* `removeCompleted` - trigger when clear completed todos
-* `toggleAll` - trigger when changing the state of all todos
+Le contrôleur gère la communication entre le modèle et la vue. Initialement, le contrôleur lie les fonctions suivantes à la vue.
 
-In addition to that, the controller is capable of handling routing of the application. The controller identifies the router changes and trigger filter function with relevant state params in setView function.
+* `newTodo` - déclenchement lors de l'ajout d'une nouvelle tâche
+* `itemEdit` - déclenchement lorsque vous double-cliquez pour modifier
+* `itemEditDone` - déclenchement la modification des tâches est terminée
+* `itemEditCancel` - déclenchement quand la modification des tâches est annulée
+* `itemRemove` - déclenchement quand une tâche est supprimée
+* `itemToggle` - déclenchement quand l'état d'une tâche est modifiée
+* `removeCompleted` - déclenchement une fois les tâches terminées
+* `toggleAll` - déclenchement lors du changement de statut de toutes les tâches
+
+En plus de cela, le contrôleur est capable de gérer le routage de l'application. Le contrôleur identifie les changements de routeur et déclenche la fonction de filtre avec les paramètres d'état pertinents dans la fonction setView.
 
 C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
 
