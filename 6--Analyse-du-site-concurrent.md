@@ -1,4 +1,4 @@
-<img width="738" alt="Diagnostic concurrent TODOLISTME" src="https://user-images.githubusercontent.com/56991463/75473573-b5019380-5995-11ea-86de-4c04b3e01d89.png">
+<img width="554" alt="PerfToDoList" src="https://user-images.githubusercontent.com/56991463/80306461-d3341600-87c3-11ea-9105-a311ca4f2762.png">
 
 ### Nous avons analysé la performance du site internet todolistme.net avec l'outil de développement de Chrome qui nous a permis de déceler des problèmes et un moyen pour les résoudre :
 
