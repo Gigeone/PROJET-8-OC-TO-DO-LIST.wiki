@@ -1,4 +1,4 @@
-![Diag To Do](https://user-images.githubusercontent.com/56991463/75473681-eb3f1300-5995-11ea-9c4c-2e2bf2c9b921.jpg)
+<img width="531" alt="PerfToDoApp" src="https://user-images.githubusercontent.com/56991463/80306480-e9da6d00-87c3-11ea-8f23-0155803db06a.png">
 
 ### When analyzing the performance of our app in Chrome Developer Tools, we can see that the performance score is great for an app!
 
