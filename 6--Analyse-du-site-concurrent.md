@@ -1,8 +1,8 @@
 <img width="554" alt="PerfToDoList" src="https://user-images.githubusercontent.com/56991463/80306461-d3341600-87c3-11ea-9105-a311ca4f2762.png">
 
-### Nous avons analysé la performance du site internet todolistme.net avec l'outil de développement de Chrome qui nous a permis de déceler des problèmes et un moyen pour les résoudre.
+### Nous avons analysé la performance du site internet todolistme.net avec l'outil d'audit "LIGHTHOUSE" de Chrome qui nous a permis de déceler des problèmes et un moyen pour les résoudre.
 
-Score de performance : 66
+Score de performance de notre concurrent: 66
 
 Explications des données reçues:
 
@@ -13,7 +13,7 @@ Explications des données reçues:
 - Time to Interactive : Interactive indique le délai à partir duquel la page sera pleinement interactive.
 - Estimated Input Latency : ce score est une estimation du délai nécessaire à votre application pour répondre à une entrée de l’utilisateur, en millisecondes, durant la période de 5 secondes la plus active (busy) du chargement de la page. Si ce délai est supérieur à 50ms, l’utilisateur peut percevoir des lags (interactions en retard).
 
-Le gros problême pour cette application est son temps de chargement. IL  y a un >First meaningful paint and First interactive time>  trop grand et Google propose différentes solutions pour résoudre cela:
+Le gros problême pour cette application est son temps de chargement. IL  y a un First meaningful paint and First interactive time  trop grand et Google propose différentes solutions pour résoudre cela:
 
 * We need to serve the images in the next-gen format (in the webp format) for improving the performance of the app
 * We need also to enable text compression on server-side (text-based responses should be served with compression (gzip, deflate or brotli) to minimize total network bytes).
