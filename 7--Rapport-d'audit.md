@@ -2,7 +2,7 @@
 
 ### Nous avons analysé la performance de notre site internet avec l'outil d'audit "LIGHTHOUSE" de Chrome.
 
-Score de performance de notre concurrent: 99.
+Score de performance de notre site Internet: 99.
 
 Notre application est extrêmement rapide, mais il est moins complet que TodoListMe cependant il nécessite tout de même quelques améliorations.
 
