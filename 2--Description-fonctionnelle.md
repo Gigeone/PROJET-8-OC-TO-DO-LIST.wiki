@@ -4,7 +4,7 @@ Cette application permet de gérer une liste de tâches (todo-list) sans devoir 
 
 En résumé, on peut créer des todos, les éditer, les supprimer, les terminer, les réactiver et les filtrer par statut.
 
-Nous allons voir dans le détail toutes les actions possible sur notre application.
+Nous allons voir dans le détail toutes les actions possibles sur notre application.
 
 ## Accueil
 
