@@ -13,7 +13,7 @@ Explications des données reçues:
 - Time to Interactive : Interactive indique le délai à partir duquel la page sera pleinement interactive.
 - Estimated Input Latency : ce score est une estimation du délai nécessaire à votre application pour répondre à une entrée de l’utilisateur, en millisecondes, durant la période de 5 secondes la plus active (busy) du chargement de la page. Si ce délai est supérieur à 50ms, l’utilisateur peut percevoir des lags (interactions en retard).
 
-Le gros problême pour cette application est son temps de chargement. IL  y a un First meaningful paint and First interactive time  trop grand et Google propose différentes solutions pour résoudre cela:
+Le gros problême pour cette application est son temps de chargement. Il  y a un First meaningful paint and First interactive time  trop grand et Google propose différentes solutions pour résoudre cela:
 
 * Réduire le poids et la taille des images, utiliser des images de type WebP.
 * Minifier les fichiers .js et .css.
