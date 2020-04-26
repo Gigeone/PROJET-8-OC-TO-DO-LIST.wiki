@@ -36,7 +36,6 @@ Passez votre souris le todo dont vous souhaitez modifier le titre et cliquez sur
 
 <img width="500" alt="DescFonct06" src="https://user-images.githubusercontent.com/56991463/75479436-d4052300-599f-11ea-9df0-351ebb381068.png">
 
-
 Un champ de saisie vous permet alors de modifier le texte. Il vous suffira alors d'appuyer sur la touche Entrée de votre clavier pour valider la modification :
 
 <img width="631" alt="DescFonct16" src="https://user-images.githubusercontent.com/56991463/75482350-f2215200-59a4-11ea-969e-dff802aed47a.png">
@@ -67,12 +66,9 @@ Cliquez sur le bouton "Active" pour afficher les todos à terminer :
 
 <img width="500" alt="DescFonct11" src="https://user-images.githubusercontent.com/56991463/75482034-4d067980-59a4-11ea-8ba8-f8a8561a1c05.png">
 
-
-
 Cliquez sur le bouton "Completed" pour afficher les todos terminés :
 
 <img width="500" alt="DescFonct12" src="https://user-images.githubusercontent.com/56991463/75479477-e4b59900-599f-11ea-82cb-8e9a5f208cae.png">
-
 
 Cliquez sur le bouton "All" pour afficher de nouveau tous les todos :
 
